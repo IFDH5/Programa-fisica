@@ -1,0 +1,13 @@
+{
+  "sha256": "73ae91990f56ff6c06679f330554867542d03c74d6900362669de496d9743628",
+  "inicio": 390,
+  "fin": 438,
+  "fotograma_fondo": 350,
+  "centro_inicial_px": [1350, 280],
+  "radio_busqueda_px": 65,
+  "hsv_inferior": [0, 65, 45],
+  "hsv_superior": [23, 230, 240],
+  "diametro_referencia_px": 45,
+  "diametro_supuesto_m": 0.239,
+  "procedencia": "Primera toma: tramo visible de vuelo libre anterior al aro, identificado visualmente. Referencia aproximada: diámetro horizontal de la pelota en el cuadro 408 (x=1114 a 1159, y=120). Se supone pelota de tamaño 7, diámetro 0.239 m. Perspectiva y desenfoque no corregidos. No hay referencia de tiempo físico verificable: por defecto se usa el tiempo de reproducción, sin inferir g ni el factor de cámara lenta. El centro inicial solo delimita la búsqueda, no sustituye una detección."
+}

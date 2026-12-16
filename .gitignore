@@ -1,0 +1,19 @@
+__pycache__/
+*.pyc
+.venv/
+build/
+distribucion/
+*.spec
+venv/
+.env
+resultados/
+
+# Credenciales locales de Gemini
+api.env
+*.env
+
+api.env
+.env
+*.mp4
+*.pt
+VIDEOS-GRUPO-7*/

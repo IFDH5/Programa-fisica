@@ -1,0 +1,27 @@
+FISICA IA - APLICACION PORTABLE PARA WINDOWS 10/11 (64 BITS)
+
+1. Extrae TODO el ZIP (clic derecho > Extraer todo).
+2. Abre la carpeta Fisica IA.
+3. Haz doble clic en Fisica IA.exe.
+4. Escribe tu pregunta y pulsa Enviar.
+
+No necesitas instalar Python ni Ollama, ni crear cuentas o claves de API.
+El motor de IA arranca automaticamente al enviar la primera pregunta.
+No abras el ejecutable desde dentro del ZIP: primero extrae todo.
+Conserva las carpetas _internal, motor y modelos junto al ejecutable.
+No son archivos para editar: son los componentes de la aplicacion.
+
+Se recomiendan 16 GB de RAM y al menos 8 GB de espacio libre para extraer.
+La primera respuesta puede tardar varios minutos. Esta distribucion usa CPU,
+por lo que la velocidad depende de la computadora. No necesita internet para
+responder; la vista de formulas en navegador usa MathJax desde internet.
+
+Incluye Qwen 3.5 4B, Ollama y el analizador de videos del proyecto.
+Las respuestas de la IA pueden contener errores; revisa los calculos importantes.
+Los PDFs se leen como texto; para escaneos o graficos adjunta una imagen.
+Los resultados de videos y registros de errores estan en:
+%LOCALAPPDATA%\FisicaIA
+
+Para pasarla a otra computadora, comparte el ZIP completo.
+No copies solo el .exe ni incluyas claves de Gemini.
+Las licencias de los componentes se incluyen en licencias y motor/lib/ollama.

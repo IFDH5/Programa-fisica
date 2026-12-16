@@ -1,0 +1,3 @@
+FFmpeg framemd5: original AV1 y H.264 CRF 0 idénticos.
+SHA-256 original: 43b231c7abc95c6642e17d7d0ae083d25e3e6e2fa30648b81bb5871b94de6c05
+SHA-256 compatible: 26e1351c6a4fad12c80f57631a58125a9a7e3921672c69f6fb3e593dc86122fd
